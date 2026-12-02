@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.2.1](https://github.com/openfoodfacts/brand-images/compare/v0.2.0...v0.2.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* Rename St-Heubert.jpg to St-Hubert.jpg ([9890268](https://github.com/openfoodfacts/brand-images/commit/9890268558563ee11cdfd89d23f99499234a40d3))
+
+
+### Technical
+
+* pin GitHub Actions using workflow lockfile ([#49](https://github.com/openfoodfacts/brand-images/issues/49)) ([b598fe0](https://github.com/openfoodfacts/brand-images/commit/b598fe00bdb7466ea895ac6513746783c5e8c6aa))
+* replace pull_request_target with pull_request ([#47](https://github.com/openfoodfacts/brand-images/issues/47)) ([a22e23a](https://github.com/openfoodfacts/brand-images/commit/a22e23a5ea2d8070e985ca6cc9cafde6b2da83fc))
+
 ## [0.2.0](https://github.com/openfoodfacts/brand-images/compare/v0.1.0...v0.2.0) (2026-05-12)
 
 
