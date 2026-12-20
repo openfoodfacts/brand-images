@@ -19,6 +19,8 @@ jobs:
       - name: Install dependencies
         run: pip install mkdocs mkdocs-material
       - run: git config user.name 'github-actions[bot]' && git config user.email 'github-actions[bot]@users.noreply.github.com'
+      - name: Generate logo manifest
+        run: python3 scripts/generate_index_json.py --output docs/index.json
       - name: Publish docs
         env:
           BRAND_MATCH_LOGO_BASE: https://raw.githubusercontent.com/openfoodfacts/brand-images/main/xx/stores/
